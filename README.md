@@ -6,7 +6,8 @@
 Here are some ideas to get you started:
 
 
-- 🌱 I’m currently learning React native 
+- 🌱 I’m currently learning React native
+-  I know Html Css JavaScript React
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
